@@ -1,0 +1,6 @@
+[INFO] [2026-04-05 16:43:27] [ats.orchestrator] Batch start: size=3
+[INFO] [2026-04-05 16:43:32] [ats.orchestrator] Batch done in 5.63s: processed=2 filtered=1 failed=0
+[INFO] [2026-04-05 16:43:33] [ats.orchestrator] Bulk complete: submitted=3 processed=2 filtered=1 failed=0 time=21.09s throughput=0.14/s
+[INFO] [2026-04-05 16:57:17] [ats.orchestrator] Batch start: size=3
+[INFO] [2026-04-05 16:57:17] [ats.orchestrator] Batch done in 0.06s: processed=2 filtered=1 failed=0
+[INFO] [2026-04-05 16:57:17] [ats.orchestrator] Bulk complete: submitted=3 processed=2 filtered=1 failed=0 time=8.21s throughput=0.37/s

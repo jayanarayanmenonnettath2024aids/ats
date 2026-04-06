@@ -1,0 +1,24 @@
+{
+  "job_id": "92276736-3f6c-422d-9b65-28fbe6726cf9",
+  "total_submitted": 0,
+  "total_processed": 0,
+  "total_filtered": 0,
+  "total_failed": 0,
+  "time_taken_seconds": 8.05,
+  "throughput_per_second": 0.0,
+  "top_candidates": [],
+  "all_results": [],
+  "summary_stats": {
+    "avg_score": 0.0,
+    "score_distribution": {
+      "80-100": 0,
+      "60-80": 0,
+      "40-60": 0,
+      "0-40": 0
+    },
+    "most_common_missing_skill": "none",
+    "most_common_missing_skill_count": 0,
+    "cache_hits": 0,
+    "cache_hit_rate": 0.0
+  }
+}

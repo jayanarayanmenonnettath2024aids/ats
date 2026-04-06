@@ -1,0 +1,20 @@
+[INFO] [2026-04-06 09:45:49] [ats.orchestrator] Bulk complete: submitted=0 processed=0 filtered=0 failed=0 time=8.05s throughput=0.00/s
+[INFO] [2026-04-06 09:45:57] [ats.orchestrator] Bulk complete: submitted=0 processed=0 filtered=0 failed=0 time=8.34s throughput=0.00/s
+[INFO] [2026-04-06 09:51:17] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 09:51:17] [ats.orchestrator] Batch done: parsed=0 filtered_or_failed=100
+[INFO] [2026-04-06 09:51:17] [ats.orchestrator] Bulk complete: submitted=100 processed=0 filtered=100 failed=0 time=7.19s throughput=13.91/s
+[INFO] [2026-04-06 09:51:24] [ats.orchestrator] Batch start: size=50
+[INFO] [2026-04-06 09:51:24] [ats.orchestrator] Batch done: parsed=0 filtered_or_failed=50
+[INFO] [2026-04-06 09:51:24] [ats.orchestrator] Bulk complete: submitted=50 processed=0 filtered=50 failed=0 time=6.93s throughput=7.22/s
+[INFO] [2026-04-06 09:53:02] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 09:53:02] [ats.orchestrator] Batch done: parsed=0 filtered_or_failed=100
+[INFO] [2026-04-06 09:53:02] [ats.orchestrator] Bulk complete: submitted=100 processed=0 filtered=100 failed=0 time=7.92s throughput=12.63/s
+[INFO] [2026-04-06 09:53:10] [ats.orchestrator] Batch start: size=50
+[INFO] [2026-04-06 09:53:10] [ats.orchestrator] Batch done: parsed=0 filtered_or_failed=50
+[INFO] [2026-04-06 09:53:10] [ats.orchestrator] Bulk complete: submitted=50 processed=0 filtered=50 failed=0 time=7.89s throughput=6.34/s
+[INFO] [2026-04-06 09:57:31] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 09:57:38] [ats.orchestrator] Batch done in 7.21s: processed=18 filtered=82 failed=0
+[INFO] [2026-04-06 09:57:39] [ats.orchestrator] Bulk complete: submitted=100 processed=18 filtered=82 failed=0 time=14.47s throughput=6.91/s
+[INFO] [2026-04-06 09:57:46] [ats.orchestrator] Batch start: size=50
+[INFO] [2026-04-06 09:57:51] [ats.orchestrator] Batch done in 4.80s: processed=7 filtered=43 failed=0
+[INFO] [2026-04-06 09:57:51] [ats.orchestrator] Bulk complete: submitted=50 processed=7 filtered=43 failed=0 time=12.24s throughput=4.08/s
