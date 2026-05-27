@@ -1,14 +1,14 @@
 {
-  "job_id": "517cf30a-b47c-492b-9d09-0fddb7261477",
+  "job_id": "408e4531-6b62-474b-b6d3-7eaeabf62428",
   "total_submitted": 3,
   "total_processed": 2,
   "total_filtered": 1,
   "total_failed": 0,
-  "time_taken_seconds": 8.21,
-  "throughput_per_second": 0.37,
+  "time_taken_seconds": 0.11,
+  "throughput_per_second": 26.49,
   "top_candidates": [
     {
-      "candidate_id": "ac5801d5-7391-4b0c-8185-e285a23470f3",
+      "candidate_id": "1f3f3798-1d75-4773-bf38-bfdb17fe63bd",
       "file_path": "sample_resumes\\jane_smith.txt",
       "name": "Jane Smith",
       "parsed_text": "jane smith senior backend engineer skills: python, sql, fastapi, docker, redis, linux, terraform, kubernetes experience: 6 years education: master of science in computer science",
@@ -428,16 +428,16 @@
       "explanation": "Candidate Evaluation\nCandidate : Jane Smith\nRole      : Senior Backend Engineer\nScore     : 93.78%\n\nStrengths:\n- Matched 5/5 required skills: docker, fastapi, kubernetes, python, sql\n- 6.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.69\n- Matched preferred skills: linux, redis, terraform\n\nGaps:\n- Education: master (required: bachelor)\n\nRecommendation: Strong shortlist. Schedule technical round.",
       "status": "processed",
       "stage_timings": {
-        "parse": 0.0006,
-        "extract": 0.0237,
-        "embed": 0.0034,
+        "parse": 0.0004,
+        "extract": 0.0351,
+        "embed": 0.0101,
         "match": 0.0,
         "score": 0.0
       },
       "error_message": null
     },
     {
-      "candidate_id": "46417b22-8087-48f1-9d32-c430721e8f0f",
+      "candidate_id": "8ac24951-677d-4efe-a592-0af47978450c",
       "file_path": "sample_resumes\\rahul_verma.txt",
       "name": "Rahul Verma",
       "parsed_text": "rahul verma backend developer worked with python3, postgresql, flask, docker-compose, kafka, aws lambda experience: 4+ years of software engineering experience education: bachelor of technology",
@@ -857,9 +857,9 @@
       "explanation": "Candidate Evaluation\nCandidate : Rahul Verma\nRole      : Senior Backend Engineer\nScore     : 71.15%\n\nStrengths:\n- Matched 2/5 required skills: docker, python\n- 4.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.72\n- Matched preferred skills: kafka\n\nGaps:\n- Missing required skills: fastapi, kubernetes, sql\n\nRecommendation: Borderline profile. Manual review recommended.",
       "status": "processed",
       "stage_timings": {
-        "parse": 0.0008,
-        "extract": 0.0237,
-        "embed": 0.0034,
+        "parse": 0.0006,
+        "extract": 0.0351,
+        "embed": 0.0101,
         "match": 0.0,
         "score": 0.0
       },
@@ -868,7 +868,7 @@
   ],
   "all_results": [
     {
-      "candidate_id": "48ebb912-f476-4f17-bb0c-16d927e666af",
+      "candidate_id": "60f29541-963c-4f67-bd7d-43a2d95675d0",
       "file_path": "sample_resumes\\alex_junior.txt",
       "name": "Alex Junior",
       "parsed_text": "",
@@ -891,7 +891,7 @@
       "error_message": null
     },
     {
-      "candidate_id": "ac5801d5-7391-4b0c-8185-e285a23470f3",
+      "candidate_id": "1f3f3798-1d75-4773-bf38-bfdb17fe63bd",
       "file_path": "sample_resumes\\jane_smith.txt",
       "name": "Jane Smith",
       "parsed_text": "jane smith senior backend engineer skills: python, sql, fastapi, docker, redis, linux, terraform, kubernetes experience: 6 years education: master of science in computer science",
@@ -1311,16 +1311,16 @@
       "explanation": "Candidate Evaluation\nCandidate : Jane Smith\nRole      : Senior Backend Engineer\nScore     : 93.78%\n\nStrengths:\n- Matched 5/5 required skills: docker, fastapi, kubernetes, python, sql\n- 6.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.69\n- Matched preferred skills: linux, redis, terraform\n\nGaps:\n- Education: master (required: bachelor)\n\nRecommendation: Strong shortlist. Schedule technical round.",
       "status": "processed",
       "stage_timings": {
-        "parse": 0.0006,
-        "extract": 0.0237,
-        "embed": 0.0034,
+        "parse": 0.0004,
+        "extract": 0.0351,
+        "embed": 0.0101,
         "match": 0.0,
         "score": 0.0
       },
       "error_message": null
     },
     {
-      "candidate_id": "46417b22-8087-48f1-9d32-c430721e8f0f",
+      "candidate_id": "8ac24951-677d-4efe-a592-0af47978450c",
       "file_path": "sample_resumes\\rahul_verma.txt",
       "name": "Rahul Verma",
       "parsed_text": "rahul verma backend developer worked with python3, postgresql, flask, docker-compose, kafka, aws lambda experience: 4+ years of software engineering experience education: bachelor of technology",
@@ -1740,9 +1740,9 @@
       "explanation": "Candidate Evaluation\nCandidate : Rahul Verma\nRole      : Senior Backend Engineer\nScore     : 71.15%\n\nStrengths:\n- Matched 2/5 required skills: docker, python\n- 4.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.72\n- Matched preferred skills: kafka\n\nGaps:\n- Missing required skills: fastapi, kubernetes, sql\n\nRecommendation: Borderline profile. Manual review recommended.",
       "status": "processed",
       "stage_timings": {
-        "parse": 0.0008,
-        "extract": 0.0237,
-        "embed": 0.0034,
+        "parse": 0.0006,
+        "extract": 0.0351,
+        "embed": 0.0101,
         "match": 0.0,
         "score": 0.0
       },
@@ -1759,7 +1759,7 @@
     },
     "most_common_missing_skill": "fastapi",
     "most_common_missing_skill_count": 1,
-    "cache_hits": 2,
-    "cache_hit_rate": 1.0
+    "cache_hits": 1,
+    "cache_hit_rate": 0.5
   }
 }

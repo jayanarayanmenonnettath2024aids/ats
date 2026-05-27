@@ -18,3 +18,93 @@
 [INFO] [2026-04-06 09:57:46] [ats.orchestrator] Batch start: size=50
 [INFO] [2026-04-06 09:57:51] [ats.orchestrator] Batch done in 4.80s: processed=7 filtered=43 failed=0
 [INFO] [2026-04-06 09:57:51] [ats.orchestrator] Bulk complete: submitted=50 processed=7 filtered=43 failed=0 time=12.24s throughput=4.08/s
+[INFO] [2026-04-06 10:29:02] [ats.orchestrator] Batch start: size=3
+[INFO] [2026-04-06 10:29:02] [ats.orchestrator] Batch done in 0.07s: processed=2 filtered=1 failed=0
+[INFO] [2026-04-06 10:29:02] [ats.orchestrator] Bulk complete: submitted=3 processed=2 filtered=1 failed=0 time=7.51s throughput=0.40/s
+[INFO] [2026-04-06 10:29:56] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 10:30:04] [ats.orchestrator] Batch done in 8.13s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 10:30:04] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=15.87s throughput=6.30/s
+[INFO] [2026-04-06 10:30:12] [ats.orchestrator] Batch start: size=50
+[INFO] [2026-04-06 10:30:18] [ats.orchestrator] Batch done in 6.13s: processed=22 filtered=28 failed=0
+[INFO] [2026-04-06 10:30:18] [ats.orchestrator] Bulk complete: submitted=50 processed=22 filtered=28 failed=0 time=13.76s throughput=3.63/s
+[INFO] [2026-04-06 10:35:48] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 10:35:49] [ats.orchestrator] Batch done in 0.98s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 10:35:49] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=0.99s throughput=101.39/s
+[INFO] [2026-04-06 10:35:50] [ats.orchestrator] Batch start: size=50
+[INFO] [2026-04-06 10:35:50] [ats.orchestrator] Batch done in 0.53s: processed=22 filtered=28 failed=0
+[INFO] [2026-04-06 10:35:50] [ats.orchestrator] Bulk complete: submitted=50 processed=22 filtered=28 failed=0 time=0.53s throughput=93.83/s
+[INFO] [2026-04-06 10:36:57] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 10:36:59] [ats.orchestrator] Batch done in 2.69s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 10:36:59] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=6.88s throughput=14.53/s
+[INFO] [2026-04-06 10:36:59] [ats.orchestrator] Batch start: size=50
+[INFO] [2026-04-06 10:37:01] [ats.orchestrator] Batch done in 1.40s: processed=22 filtered=28 failed=0
+[INFO] [2026-04-06 10:37:01] [ats.orchestrator] Bulk complete: submitted=50 processed=22 filtered=28 failed=0 time=1.42s throughput=35.20/s
+[INFO] [2026-04-06 10:38:59] [ats.orchestrator] Batch start: size=3
+[INFO] [2026-04-06 10:38:59] [ats.orchestrator] Batch done in 0.10s: processed=2 filtered=1 failed=0
+[INFO] [2026-04-06 10:38:59] [ats.orchestrator] Bulk complete: submitted=3 processed=2 filtered=1 failed=0 time=0.11s throughput=28.19/s
+[INFO] [2026-04-06 10:39:06] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 10:39:07] [ats.orchestrator] Batch done in 0.93s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 10:39:07] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=0.94s throughput=106.17/s
+[INFO] [2026-04-06 10:39:07] [ats.orchestrator] Batch start: size=50
+[INFO] [2026-04-06 10:39:07] [ats.orchestrator] Batch done in 0.35s: processed=22 filtered=28 failed=0
+[INFO] [2026-04-06 10:39:07] [ats.orchestrator] Bulk complete: submitted=50 processed=22 filtered=28 failed=0 time=0.36s throughput=140.63/s
+[INFO] [2026-04-06 10:43:21] [ats.orchestrator] Batch start: size=3
+[INFO] [2026-04-06 10:43:21] [ats.orchestrator] Batch done in 0.10s: processed=2 filtered=1 failed=0
+[INFO] [2026-04-06 10:43:21] [ats.orchestrator] Bulk complete: submitted=3 processed=2 filtered=1 failed=0 time=0.11s throughput=26.49/s
+[INFO] [2026-04-06 10:43:25] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 10:43:31] [ats.orchestrator] Batch done in 5.74s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 10:43:31] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=5.75s throughput=17.38/s
+[INFO] [2026-04-06 10:43:31] [ats.orchestrator] Batch start: size=50
+[INFO] [2026-04-06 10:43:32] [ats.orchestrator] Batch done in 1.25s: processed=22 filtered=28 failed=0
+[INFO] [2026-04-06 10:43:32] [ats.orchestrator] Bulk complete: submitted=50 processed=22 filtered=28 failed=0 time=1.26s throughput=39.56/s
+[INFO] [2026-04-06 11:11:28] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 11:11:29] [ats.orchestrator] Batch done: parsed=0 filtered_or_failed=100
+[INFO] [2026-04-06 11:11:29] [ats.orchestrator] Bulk complete: submitted=100 processed=0 filtered=100 failed=0 time=7.12s throughput=14.04/s
+[INFO] [2026-04-06 11:20:41] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 11:20:42] [ats.orchestrator] Batch done in 0.75s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 11:20:42] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=0.75s throughput=133.04/s
+[INFO] [2026-04-06 11:51:21] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 11:51:22] [ats.orchestrator] Batch done in 0.68s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 11:51:22] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=0.68s throughput=146.15/s
+[INFO] [2026-04-06 11:54:16] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 11:54:17] [ats.orchestrator] Batch done in 1.19s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 11:54:17] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=1.20s throughput=83.14/s
+[INFO] [2026-04-06 12:08:53] [ats.orchestrator] Batch start: size=3
+[INFO] [2026-04-06 12:08:53] [ats.orchestrator] Batch done in 0.03s: processed=1 filtered=2 failed=0
+[INFO] [2026-04-06 12:08:53] [ats.orchestrator] Bulk complete: submitted=3 processed=1 filtered=2 failed=0 time=5.48s throughput=0.55/s
+[INFO] [2026-04-06 12:09:27] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:09:28] [ats.orchestrator] Batch done in 1.45s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 12:09:28] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=1.47s throughput=68.25/s
+[INFO] [2026-04-06 12:11:53] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:11:54] [ats.orchestrator] Batch done in 0.58s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 12:11:54] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=0.58s throughput=171.00/s
+[INFO] [2026-04-06 12:18:27] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:18:28] [ats.orchestrator] Batch done in 1.16s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 12:18:28] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=1.17s throughput=85.30/s
+[INFO] [2026-04-06 12:20:44] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:20:45] [ats.orchestrator] Batch done in 1.09s: processed=48 filtered=52 failed=0
+[INFO] [2026-04-06 12:20:45] [ats.orchestrator] Bulk complete: submitted=100 processed=48 filtered=52 failed=0 time=1.19s throughput=84.29/s
+[INFO] [2026-04-06 12:20:55] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:20:56] [ats.orchestrator] Batch done in 1.60s: processed=51 filtered=49 failed=0
+[INFO] [2026-04-06 12:20:56] [ats.orchestrator] Bulk complete: submitted=100 processed=51 filtered=49 failed=0 time=1.69s throughput=59.22/s
+[INFO] [2026-04-06 12:23:29] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:23:30] [ats.orchestrator] Batch done in 1.08s: processed=51 filtered=49 failed=0
+[INFO] [2026-04-06 12:23:30] [ats.orchestrator] Bulk complete: submitted=100 processed=51 filtered=49 failed=0 time=1.10s throughput=90.81/s
+[INFO] [2026-04-06 12:35:29] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:35:29] [ats.orchestrator] Batch done in 0.62s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 12:35:29] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=0.62s throughput=160.02/s
+[INFO] [2026-04-06 12:36:11] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:36:11] [ats.orchestrator] Batch done in 0.59s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 12:36:11] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=0.60s throughput=167.35/s
+[INFO] [2026-04-06 12:37:18] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:37:19] [ats.orchestrator] Batch done in 0.59s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 12:37:19] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=0.59s throughput=169.72/s
+[INFO] [2026-04-06 12:45:10] [ats.orchestrator] Batch start: size=100
+[INFO] [2026-04-06 12:45:11] [ats.orchestrator] Batch done in 1.68s: processed=49 filtered=51 failed=0
+[INFO] [2026-04-06 12:45:11] [ats.orchestrator] Bulk complete: submitted=100 processed=49 filtered=51 failed=0 time=1.69s throughput=59.21/s
+[INFO] [2026-04-06 13:12:51] [ats.orchestrator] Batch start: size=16
+[INFO] [2026-04-06 13:12:52] [ats.orchestrator] Batch done in 0.34s: processed=11 filtered=5 failed=0
+[INFO] [2026-04-06 13:12:52] [ats.orchestrator] Bulk complete: submitted=16 processed=11 filtered=5 failed=0 time=0.36s throughput=44.86/s
+[INFO] [2026-04-06 13:14:53] [ats.orchestrator] Batch start: size=16
+[INFO] [2026-04-06 13:14:54] [ats.orchestrator] Batch done in 0.30s: processed=11 filtered=5 failed=0
+[INFO] [2026-04-06 13:14:54] [ats.orchestrator] Bulk complete: submitted=16 processed=11 filtered=5 failed=0 time=0.32s throughput=50.35/s

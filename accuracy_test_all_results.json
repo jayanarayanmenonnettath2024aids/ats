@@ -1,0 +1,3642 @@
+{
+  "job_id": "a1a2ee3b-42bd-48c9-a062-2e19436bfb12",
+  "total_submitted": 100,
+  "total_processed": 49,
+  "total_filtered": 51,
+  "total_failed": 0,
+  "time_taken_seconds": 0.59,
+  "throughput_per_second": 169.72,
+  "top_candidates": [
+    {
+      "candidate_id": "668ee675-7694-47d9-8a27-eb46e414d4cc",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_002_missing_phone.docx",
+      "name": "Resume 002 Missing Phone",
+      "parsed_text": "bob smith data analyst | austin, tx | bob@email.com summary analyst with 3 years in bi. skills sql  tableau  python experience dataco | analyst | 2021present built dashboards for exec team education ut austin  b.s. statistics (2021)",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "tableau"
+      ],
+      "experience_years": 3.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 40.0,
+        "experience": 100.0,
+        "semantic": 44.64,
+        "education": 40.0,
+        "final": 58.93
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes"
+      ],
+      "matched_skills": [
+        "python",
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 002 Missing Phone\nRole      : Senior Backend Engineer\nScore     : 58.93%\n\nStrengths:\n- Matched 2/5 required skills: python, sql\n- 3.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.45\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0421,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "cc7adcf3-acec-4d55-8f1a-731b8d412a80",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_065_industry_change_unrelated.docx",
+      "name": "Resume 065 Industry Change Unrelated",
+      "parsed_text": "james cook software engineer | nashville, tn | 555-450-4500 | james@email.com summary unique career: 8 years as professional chef  2-year coding bootcamp  software engineer. skills python  react  sql experience techstartup | software engineer | 2022present full-stack feature development top nashville restaurant | executive chef | 20142020 managed kitchen of 20 michelin bib gourmand 2018 education nashville software school  full stack development bootcamp (2022) culinary institute of america  a.o.s. culinary arts (2014)",
+      "extracted_skills": [
+        "chef",
+        "python",
+        "react",
+        "sql"
+      ],
+      "experience_years": 8.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 40.0,
+        "experience": 100.0,
+        "semantic": 42.03,
+        "education": 40.0,
+        "final": 58.41
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes"
+      ],
+      "matched_skills": [
+        "python",
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 065 Industry Change Unrelated\nRole      : Senior Backend Engineer\nScore     : 58.41%\n\nStrengths:\n- Matched 2/5 required skills: python, sql\n- 8.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.42\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1138,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "f992b20d-ba23-4c93-93fa-e1a49f2d08c8",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_028_no_education.docx",
+      "name": "Resume 028 No Education",
+      "parsed_text": "zach miller self-taught developer | las vegas, nv | 555-080-8080 | zach@email.com summary self-taught engineer with 8 years professional experience. no formal degree. skills python  machine learning  data engineering experience techstartup | lead data engineer | 2020present built ml pipeline processing 1b events/day datafirm | data engineer | 20162020 etl and warehousing",
+      "extracted_skills": [
+        "etl",
+        "python"
+      ],
+      "experience_years": 8.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 100.0,
+        "semantic": 55.19,
+        "education": 40.0,
+        "final": 53.04
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 028 No Education\nRole      : Senior Backend Engineer\nScore     : 53.04%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 8.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.55\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1177,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "f209e4f9-ab06-4f9f-ae5f-f6ca01b049f6",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_061_hedge_fund_finance.docx",
+      "name": "Resume 061 Hedge Fund Finance",
+      "parsed_text": "felix thornton portfolio manager | greenwich, ct | 555-410-4100 | felix@hedgefund.com summary equity l/s portfolio manager, aum $2.3b. annualized alpha +8.2% over 5 years (sharpe 1.8). skills equity research  risk management  bloomberg  python/factset experience tiger cub fund | portfolio manager | 2018present managed $2.3b l/s equity book hired and managed team of 4 analysts education columbia business school  mba (2015)",
+      "extracted_skills": [
+        "python"
+      ],
+      "experience_years": 5.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 20.0,
+        "experience": 100.0,
+        "semantic": 16.95,
+        "education": 100.0,
+        "final": 51.39
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 061 Hedge Fund Finance\nRole      : Senior Backend Engineer\nScore     : 51.39%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 5.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.17\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1144,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "24022358-917c-4d95-9363-1c6d5f609b79",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_049_two_page_long.docx",
+      "name": "Resume 049 Two Page Long",
+      "parsed_text": "tina brooks senior software architect | columbus, oh | 555-290-2900 | tina@email.com summary distinguished software architect with 20 years designing enterprise systems across finance, healthcare, and e-commerce sectors. skills java  spring  microservices  event sourcing  cqrs  ddd  kafka  aws  architecture experience enterprise bank | chief architect | 2018present designed core banking platform serving 5m customers led 40-person architecture guild cut infrastructure costs by $3m/year drove migration from mainframe to cloud healthsystem | principal architect | 20142018 architected ehr integration platform hipaa-compliant data lake hl7 fhir implementation retailco | senior software engineer | 20102014 built order management system scaled to handle black friday 10x load startupco | lead engineer | 20072010 greenfield platform development agile transformation consultingfirm | software engineer | 20042007 client-facing projects across industries education ohio state  m.s. computer science (2004) ohio state  b.s. mathematics (2002)",
+      "extracted_skills": [
+        "agile",
+        "aws",
+        "black",
+        "java",
+        "kafka",
+        "microservices",
+        "spring"
+      ],
+      "experience_years": 20.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 2.0,
+        "experience": 100.0,
+        "semantic": 51.25,
+        "education": 100.0,
+        "final": 51.05
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 049 Two Page Long\nRole      : Senior Backend Engineer\nScore     : 51.05%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 20.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.51\n- Matched preferred skills: kafka\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1553,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "9839e9b3-eddf-46be-8ba3-14ec35d65ad7",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_031_very_senior.docx",
+      "name": "Resume 031 Very Senior",
+      "parsed_text": "charles wellington chief technology officer | washington, dc | 555-110-1100 | charles@email.com summary cto with 30+ years of industry experience. led technology organizations of 5,000+ engineers. skills executive leadership  p&l  digital transformation experience fortune 100 corp | cto | 2010present led $500m it budget board-level technology strategy gov agency | deputy cto | 20052010 modernized legacy systems defense contractor | vp engineering | 20002005 dod classified projects ibm | senior engineer | 19952000 mainframe systems ibm | engineer | 19921995 entry level systems programming education carnegie mellon  m.s. computer science (1992) penn state  b.s. computer science (1990)",
+      "extracted_skills": [],
+      "experience_years": 30.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 0.0,
+        "experience": 100.0,
+        "semantic": 36.72,
+        "education": 100.0,
+        "final": 47.34
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 031 Very Senior\nRole      : Senior Backend Engineer\nScore     : 47.34%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 30.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.37\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1289,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "b258fab9-fdca-4935-b02b-d40dcd230981",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_029_international_address.docx",
+      "name": "Resume 029 International Address",
+      "parsed_text": "aiko tanaka business analyst | 2-1-1 marunouchi, chiyoda, tokyo 100-0005, japan | +81-3-1234-5678 | aiko@email.jp summary bilingual (japanese/english) ba with 6 years cross-border experience. skills sql  tableau  japanese  english experience sony corporation | senior business analyst | 2018present led data transformation initiative education keio university  b.a. economics (2018)",
+      "extracted_skills": [
+        "sql",
+        "tableau"
+      ],
+      "experience_years": 6.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 100.0,
+        "semantic": 14.0,
+        "education": 40.0,
+        "final": 44.8
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python"
+      ],
+      "matched_skills": [
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 029 International Address\nRole      : Senior Backend Engineer\nScore     : 44.80%\n\nStrengths:\n- Matched 1/5 required skills: sql\n- 6.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.14\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.079,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "3a088330-0439-4701-a582-fbd2e384e5d9",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_001_normal_baseline.docx",
+      "name": "Resume 001 Normal Baseline",
+      "parsed_text": "alice johnson software engineer | new york, ny | (555) 123-4567 | alice.johnson@email.com summary experienced software engineer with 5 years building scalable web applications. skills javascript  react  node.js  postgresql experience techcorp | senior software engineer | 2020present led migration to microservices reduced load time by 40% startup inc | software engineer | 20182020 built rest apis deployed ci/cd pipelines education mit  b.s. computer science (2018)",
+      "extracted_skills": [
+        "ci/cd",
+        "javascript",
+        "microservices",
+        "postgresql",
+        "react"
+      ],
+      "experience_years": 5.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 100.0,
+        "semantic": 53.03,
+        "education": 40.0,
+        "final": 44.61
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 001 Normal Baseline\nRole      : Senior Backend Engineer\nScore     : 44.61%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 5.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.53\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0545,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "b555e187-9ce8-4f65-824c-4a26f9469e5d",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_095_dot_separated_skills.docx",
+      "name": "Resume 095 Dot Separated Skills",
+      "parsed_text": "oscar lee backend engineer | seattle, wa | 555-740-7400 | oscar@email.com summary python  fastapi  postgresql  redis  celery  docker  aws  github  pytest  alembic  sqlalchemy  pydantic  asyncio skills python  fastapi  postgresql  redis  aws experience apifirst | backend engineer | 2021present built high-performance rest apis serving 50m req/day education uw  b.s. cs (2021)",
+      "extracted_skills": [
+        "alembic",
+        "aws",
+        "celery",
+        "docker",
+        "fastapi",
+        "postgresql",
+        "python",
+        "redis",
+        "sqlalchemy"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 62.0,
+        "experience": 0.0,
+        "semantic": 70.34,
+        "education": 40.0,
+        "final": 42.87
+      },
+      "missing_skills": [
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "docker",
+        "fastapi",
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 095 Dot Separated Skills\nRole      : Senior Backend Engineer\nScore     : 42.87%\n\nStrengths:\n- Matched 3/5 required skills: docker, fastapi, python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.70\n- Matched preferred skills: redis\n\nGaps:\n- Missing required skills: kubernetes, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0698,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "bd9e835e-aa7a-4402-9e17-4214e826d2c5",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_058_coding_in_summary.docx",
+      "name": "Resume 058 Coding In Summary",
+      "parsed_text": "chad stevens platform engineer | austin, tx | 555-380-3800 | chad@email.com summary tech stack: python >= 3.11 | node.js >= 20 | postgresql >= 15 | redis >= 7 | docker >= 24 | kubectl >= 1.28 skills python  node.js  postgresql experience platformco | platform engineer | 2021present built internal paas on kubernetes education ut  b.s. cs (2021)",
+      "extracted_skills": [
+        "docker",
+        "javascript",
+        "kubernetes",
+        "postgresql",
+        "python",
+        "redis"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 62.0,
+        "experience": 0.0,
+        "semantic": 67.21,
+        "education": 40.0,
+        "final": 42.24
+      },
+      "missing_skills": [
+        "fastapi",
+        "sql"
+      ],
+      "matched_skills": [
+        "docker",
+        "kubernetes",
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 058 Coding In Summary\nRole      : Senior Backend Engineer\nScore     : 42.24%\n\nStrengths:\n- Matched 3/5 required skills: docker, kubernetes, python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.67\n- Matched preferred skills: redis\n\nGaps:\n- Missing required skills: fastapi, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1061,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "fec68704-573f-457c-80e7-c0f0dc4f8ed9",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_023_long_skills_list.docx",
+      "name": "Resume 023 Long Skills List",
+      "parsed_text": "uma johansson full stack developer | san jose, ca | 555-030-3030 | uma@email.com summary versatile developer proficient in many technologies. skills javascript  typescript  react  angular  vue  node.js  express  django  flask  fastapi  spring boot  ruby on rails  php  laravel  postgresql  mysql  mongodb  redis  elasticsearch  aws  gcp  azure  docker  kubernetes  terraform  jenkins  github actions  graphql  rest  grpc experience bigtech | senior full stack engineer | 2018present worked across entire stack education sjsu  b.s. software engineering (2018)",
+      "extracted_skills": [
+        "angular",
+        "aws",
+        "azure",
+        "django",
+        "docker",
+        "elasticsearch",
+        "express",
+        "fastapi",
+        "flask",
+        "gcp",
+        "github actions",
+        "graphql",
+        "grpc",
+        "javascript",
+        "jenkins",
+        "kubernetes",
+        "laravel",
+        "mongodb",
+        "mysql",
+        "php",
+        "postgresql",
+        "react",
+        "redis",
+        "ruby",
+        "spring",
+        "terraform",
+        "typescript",
+        "vue"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 64.0,
+        "experience": 0.0,
+        "semantic": 63.17,
+        "education": 40.0,
+        "final": 42.23
+      },
+      "missing_skills": [
+        "python",
+        "sql"
+      ],
+      "matched_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 023 Long Skills List\nRole      : Senior Backend Engineer\nScore     : 42.23%\n\nStrengths:\n- Matched 3/5 required skills: docker, fastapi, kubernetes\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.63\n- Matched preferred skills: redis, terraform\n\nGaps:\n- Missing required skills: python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1024,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "5d5dc563-552d-4949-b92c-383e280a738b",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_022_freelance_history.docx",
+      "name": "Resume 022 Freelance History",
+      "parsed_text": "tara hill freelance developer | austin, tx | 555-020-2020 | tara@freelance.com summary independent contractor for 7 years. skills wordpress  php  javascript experience self-employed / various clients | freelance web developer | 2017present built 100+ websites clients include fortune 500 companies education ut austin  b.f.a. graphic design (2017)",
+      "extracted_skills": [
+        "javascript",
+        "php",
+        "wordpress"
+      ],
+      "experience_years": 7.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 100.0,
+        "semantic": 33.17,
+        "education": 40.0,
+        "final": 40.63
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 022 Freelance History\nRole      : Senior Backend Engineer\nScore     : 40.63%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 7.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.33\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0658,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "2dcb6980-ceca-484f-862c-d40a7392028f",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_073_high_salary_numbers.docx",
+      "name": "Resume 073 High Salary Numbers",
+      "parsed_text": "richard tan managing director | new york, ny | 555-530-5300 | richard@email.com summary md at bulge bracket bank. total comp fy2023: $4.2m (base $500k + bonus $3.7m). 15 years at same firm. skills m&a  capital markets  client coverage experience goldman sachs | managing director | 2018present coverage of tmt sector led $8b acquisition in 2023 education harvard  b.a. economics (2008)",
+      "extracted_skills": [],
+      "experience_years": 15.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 100.0,
+        "semantic": 15.84,
+        "education": 40.0,
+        "final": 37.17
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 073 High Salary Numbers\nRole      : Senior Backend Engineer\nScore     : 37.17%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 15.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.16\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0914,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "e8c436fc-5f87-417c-bedf-678e7002353f",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_012_social_links_contact.docx",
+      "name": "Resume 012 Social Links Contact",
+      "parsed_text": "karen nguyen devops engineer | portland, or | 555-200-3000 | karen@email.com summary linkedin: linkedin.com/in/karennguyen | github: github.com/knguyen skills kubernetes  docker  terraform experience cloudops | devops engineer | 2019present reduced deployment time by 60% education psu  b.s. cs (2019)",
+      "extracted_skills": [
+        "docker",
+        "kubernetes",
+        "terraform"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 42.0,
+        "experience": 0.0,
+        "semantic": 51.5,
+        "education": 40.0,
+        "final": 31.1
+      },
+      "missing_skills": [
+        "fastapi",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [
+        "docker",
+        "kubernetes"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 012 Social Links Contact\nRole      : Senior Backend Engineer\nScore     : 31.10%\n\nStrengths:\n- Matched 2/5 required skills: docker, kubernetes\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.52\n- Matched preferred skills: terraform\n\nGaps:\n- Missing required skills: fastapi, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0822,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "e2240bf9-37bd-4986-b1f2-191547489625",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_068_very_short_tenures.docx",
+      "name": "Resume 068 Very Short Tenures",
+      "parsed_text": "maya singh engineer | sf, ca | 555-480-4800 | maya@email.com summary seeking stable long-term opportunity. previous short tenures due to startup closures. skills python  go  kubernetes experience startup (closed) | engineer | oct 2023dec 2023 company closed after series a failed another startup (acquired) | engineer | may 2023sep 2023 company acquired, team dissolved stable corp | engineer | 20212023 solid 2-year run education berkeley  b.s. eecs (2021)",
+      "extracted_skills": [
+        "go",
+        "kubernetes",
+        "python"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 40.0,
+        "experience": 0.0,
+        "semantic": 48.96,
+        "education": 40.0,
+        "final": 29.79
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "sql"
+      ],
+      "matched_skills": [
+        "kubernetes",
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 068 Very Short Tenures\nRole      : Senior Backend Engineer\nScore     : 29.79%\n\nStrengths:\n- Matched 2/5 required skills: kubernetes, python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.49\n\nGaps:\n- Missing required skills: docker, fastapi, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1036,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    }
+  ],
+  "all_results": [
+    {
+      "candidate_id": "3c54d66e-aad8-4df0-b4e4-77f9bdd179bd",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_003_missing_email.docx",
+      "name": "Resume 003 Missing Email",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "0c5de8fe-b146-4460-8b3a-39ebdecd55d5",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_004_very_long_name.docx",
+      "name": "Resume 004 Very Long Name",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "afd6bdbc-9ae1-49d9-bafc-852db10a73a7",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_008_emoji_in_content.docx",
+      "name": "Resume 008 Emoji In Content",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "094e52ae-9a02-478e-a363-b77f55a7d1ab",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_009_all_caps_name.docx",
+      "name": "Resume 009 All Caps Name",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "ba571a47-b308-41c7-b965-8184016c2046",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_010_no_experience.docx",
+      "name": "Resume 010 No Experience",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "9ef74df6-08ab-4d3a-8a44-3400cf7609d1",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_011_multiple_phones.docx",
+      "name": "Resume 011 Multiple Phones",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "3a61ddfc-af12-40c0-957f-051fc3502fb7",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_014_phd_candidate.docx",
+      "name": "Resume 014 Phd Candidate",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "4c8a5a84-8d8c-47a8-9f33-a6ec68f8e63c",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_015_career_changer.docx",
+      "name": "Resume 015 Career Changer",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "e220a8e0-c589-4231-8410-19144a3d1169",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_016_job_hopper.docx",
+      "name": "Resume 016 Job Hopper",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "92aa7b92-7546-4f5d-ae8f-5832d0828d7f",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_017_employment_gap.docx",
+      "name": "Resume 017 Employment Gap",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "d8f5f091-f64d-49ff-af9a-4c345f19ca7c",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_021_special_company_names.docx",
+      "name": "Resume 021 Special Company Names",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "8e5e1fbb-c760-43bc-8b20-dcd6ea4a3f6b",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_026_inconsistent_dates.docx",
+      "name": "Resume 026 Inconsistent Dates",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "711172bf-3aa8-4223-ae73-0defef0d2ecd",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_027_overlapping_dates.docx",
+      "name": "Resume 027 Overlapping Dates",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "5988375a-ae68-4a28-b4d6-5109ec982a0c",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_030_symbols_in_bullets.docx",
+      "name": "Resume 030 Symbols In Bullets",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "9d7d09dc-7422-4444-a62f-d1fb2ed9f23d",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_032_military_to_civilian.docx",
+      "name": "Resume 032 Military To Civilian",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "29acbe45-987a-4b6e-9093-9c1dd3b3d8e4",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_035_board_member.docx",
+      "name": "Resume 035 Board Member",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "50268a03-341f-4297-9251-b0540431df61",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_036_unicode_bullets_content.docx",
+      "name": "Resume 036 Unicode Bullets Content",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "3b226310-3db4-41bd-b50a-f549e8ceb056",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_037_volunteer_heavy.docx",
+      "name": "Resume 037 Volunteer Heavy",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "4c7bce24-7f3f-435a-939a-b37c75fa1be8",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_039_multiline_title.docx",
+      "name": "Resume 039 Multiline Title",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "954ecd89-2df3-498d-b8fc-1a70719f15a8",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_043_very_old_graduation.docx",
+      "name": "Resume 043 Very Old Graduation",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "f8a7122c-33fd-4a0a-a37d-dae878b8779a",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_045_references_listed.docx",
+      "name": "Resume 045 References Listed",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "11f099a5-8e56-489a-abfa-9bc6f6ca4393",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_047_gap_year_mentioned.docx",
+      "name": "Resume 047 Gap Year Mentioned",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "c61e7f7d-52b7-4b97-b91d-e8bbe76cc219",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_048_salary_listed.docx",
+      "name": "Resume 048 Salary Listed",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "7b55e48b-2df3-42f0-9c74-2aaac3938d2c",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_050_honors_listed.docx",
+      "name": "Resume 050 Honors Listed",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "68189130-dc3c-46d5-bda3-fe59b955d822",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_051_startup_founder.docx",
+      "name": "Resume 051 Startup Founder",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "d6a6e5de-ed9d-4240-80c9-cfcf24734689",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_053_legal_name_change.docx",
+      "name": "Resume 053 Legal Name Change",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "9b474c3d-81e9-46b4-9b1d-053485231206",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_057_no_skills_section.docx",
+      "name": "Resume 057 No Skills Section",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "d209d365-0bd4-4471-aea2-8750852b7e1f",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_060_mixed_languages.docx",
+      "name": "Resume 060 Mixed Languages",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "e23f8502-2df0-4350-aace-811489619ba5",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_062_medical_professional.docx",
+      "name": "Resume 062 Medical Professional",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "8ebb21bc-ba1c-46a8-b1c1-8138ef7d5c9f",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_064_patent_holder.docx",
+      "name": "Resume 064 Patent Holder",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "14be4a74-af3a-49ce-8ef3-ac2078cba56c",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_066_special_edu_background.docx",
+      "name": "Resume 066 Special Edu Background",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "0d64da0b-79e5-4ed5-bedf-c57bf91a5c0a",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_067_multilocation_work.docx",
+      "name": "Resume 067 Multilocation Work",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "fd7aa931-8a6e-4564-bc73-6b039f7078d4",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_069_numbers_heavy_bullets.docx",
+      "name": "Resume 069 Numbers Heavy Bullets",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "2362dcb4-b36f-4f8a-8ee6-9406be4c29aa",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_070_government_security.docx",
+      "name": "Resume 070 Government Security",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "1cbbcac5-f6c7-44f1-82fd-f00771070604",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_071_typos_in_content.docx",
+      "name": "Resume 071 Typos In Content",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "6727f4bf-1f6a-4209-b90f-c3510feb7267",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_074_disability_accommodation.docx",
+      "name": "Resume 074 Disability Accommodation",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "ac661cf8-3e59-42ac-b699-91f396d998fd",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_076_repeated_company.docx",
+      "name": "Resume 076 Repeated Company",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "ee6dfb1c-b662-45a6-be54-d7550c3b56ab",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_078_nonprofit_executive.docx",
+      "name": "Resume 078 Nonprofit Executive",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "a9ecef34-4ff2-4b9e-b84e-864d5954ee63",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_080_name_with_suffix.docx",
+      "name": "Resume 080 Name With Suffix",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "e07e6a04-6ef5-48b8-bcb3-8ea31976f4ae",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_081_single_bullet_per_job.docx",
+      "name": "Resume 081 Single Bullet Per Job",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "396137fe-28da-4629-bb5e-51bde6eddfa1",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_083_url_in_company.docx",
+      "name": "Resume 083 Url In Company",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "9331b351-29e4-471d-bd10-093cc5188c68",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_084_reverse_chronological_broken.docx",
+      "name": "Resume 084 Reverse Chronological Broken",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "be540f08-4425-4c90-8b26-b063f088d57f",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_085_hedge_abbreviations.docx",
+      "name": "Resume 085 Hedge Abbreviations",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "65d93cfb-a711-4c2a-b151-ee757f0e5257",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_086_visa_status_mentioned.docx",
+      "name": "Resume 086 Visa Status Mentioned",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "63e40dae-2215-45b3-bf1c-d5cbe78c5835",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_087_artist_creative_resume.docx",
+      "name": "Resume 087 Artist Creative Resume",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "dc90cae6-5aa2-411b-9cb2-b565d79143e6",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_088_sports_professional.docx",
+      "name": "Resume 088 Sports Professional",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "b38aa1cb-cec0-4e67-8350-ef96627c4d4d",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_089_personal_info_overshared.docx",
+      "name": "Resume 089 Personal Info Overshared",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "5faf7856-0475-41b5-a0bd-676b6fa2f16a",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_090_whitespace_heavy_summary.docx",
+      "name": "Resume 090 Whitespace Heavy Summary",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "168b6e57-e258-436f-b2f8-f2ba200cc858",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_096_dashes_not_bullets.docx",
+      "name": "Resume 096 Dashes Not Bullets",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "ecec9dd3-0e2e-49b5-8465-880f02ccc76c",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_098_religious_institution.docx",
+      "name": "Resume 098 Religious Institution",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "1ddcc7d8-17c5-4cb6-871c-2f9e9f72afe4",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_099_hundred_percent_remote.docx",
+      "name": "Resume 099 Hundred Percent Remote",
+      "parsed_text": "",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 0.0,
+        "education": 0.0,
+        "final": 0.0
+      },
+      "missing_skills": [],
+      "matched_skills": [],
+      "explanation": "Filtered out by pre-filter",
+      "status": "filtered",
+      "stage_timings": {},
+      "error_message": null
+    },
+    {
+      "candidate_id": "3a088330-0439-4701-a582-fbd2e384e5d9",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_001_normal_baseline.docx",
+      "name": "Resume 001 Normal Baseline",
+      "parsed_text": "alice johnson software engineer | new york, ny | (555) 123-4567 | alice.johnson@email.com summary experienced software engineer with 5 years building scalable web applications. skills javascript  react  node.js  postgresql experience techcorp | senior software engineer | 2020present led migration to microservices reduced load time by 40% startup inc | software engineer | 20182020 built rest apis deployed ci/cd pipelines education mit  b.s. computer science (2018)",
+      "extracted_skills": [
+        "ci/cd",
+        "javascript",
+        "microservices",
+        "postgresql",
+        "react"
+      ],
+      "experience_years": 5.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 100.0,
+        "semantic": 53.03,
+        "education": 40.0,
+        "final": 44.61
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 001 Normal Baseline\nRole      : Senior Backend Engineer\nScore     : 44.61%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 5.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.53\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0545,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "668ee675-7694-47d9-8a27-eb46e414d4cc",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_002_missing_phone.docx",
+      "name": "Resume 002 Missing Phone",
+      "parsed_text": "bob smith data analyst | austin, tx | bob@email.com summary analyst with 3 years in bi. skills sql  tableau  python experience dataco | analyst | 2021present built dashboards for exec team education ut austin  b.s. statistics (2021)",
+      "extracted_skills": [
+        "python",
+        "sql",
+        "tableau"
+      ],
+      "experience_years": 3.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 40.0,
+        "experience": 100.0,
+        "semantic": 44.64,
+        "education": 40.0,
+        "final": 58.93
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes"
+      ],
+      "matched_skills": [
+        "python",
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 002 Missing Phone\nRole      : Senior Backend Engineer\nScore     : 58.93%\n\nStrengths:\n- Matched 2/5 required skills: python, sql\n- 3.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.45\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0421,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "04048f5f-bfc2-440a-ad75-4b0b102112f1",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_005_minimal_one_page.docx",
+      "name": "Resume 005 Minimal One Page",
+      "parsed_text": "dan lee intern | sf, ca | 555-111-2222 | dan@email.com skills python education stanford  b.s. cs (2024)",
+      "extracted_skills": [
+        "python"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 45.8,
+        "education": 40.0,
+        "final": 21.16
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 005 Minimal One Page\nRole      : Senior Backend Engineer\nScore     : 21.16%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.46\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0717,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "1f4f00b4-9bee-45cb-98bd-dc7c702f3005",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_006_very_long_summary.docx",
+      "name": "Resume 006 Very Long Summary",
+      "parsed_text": "eve martinez researcher | boston, ma | 555-222-3333 | eve@email.com summary highly accomplished researcher with over fifteen years of cross-disciplinary experience spanning computational biology, machine learning, genomics, high-performance computing, and clinical data science. demonstrated expertise in designing and executing large-scale multi-omics studies with cohorts exceeding 100,000 participants. published 42 peer-reviewed papers in top-tier journals including nature, science, and cell. recipient of multiple nih r01 grants totaling $8m in funding. passionate about translating fundamental discoveries into real-world clinical tools that improve patient outcomes globally. skills r  python  statistics  genomics  ml experience harvard medical school | associate professor | 2015present led team of 12 researchers secured $8m in nih grants education johns hopkins  ph.d. biostatistics (2010)",
+      "extracted_skills": [
+        "python",
+        "r"
+      ],
+      "experience_years": 0.0,
+      "education_level": "phd",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 27.45,
+        "education": 100.0,
+        "final": 23.49
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 006 Very Long Summary\nRole      : Senior Backend Engineer\nScore     : 23.49%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.27\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: phd (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0468,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "1820bc95-1f9c-47e4-bc89-5fb36ead28b8",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_007_special_chars_name.docx",
+      "name": "Resume 007 Special Chars Name",
+      "parsed_text": "franois mller-elik ux designer | paris, france | +33-1-23-45-67 | francois@email.com summary designer with eu-focused experience. skills figma  sketch  html/css experience agence crative | lead designer | 2018present redesigned flagship product education sciences po  m.s. design (2018)",
+      "extracted_skills": [
+        "figma"
+      ],
+      "experience_years": 0.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 28.86,
+        "education": 100.0,
+        "final": 15.77
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 007 Special Chars Name\nRole      : Senior Backend Engineer\nScore     : 15.77%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.29\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0557,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "e8c436fc-5f87-417c-bedf-678e7002353f",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_012_social_links_contact.docx",
+      "name": "Resume 012 Social Links Contact",
+      "parsed_text": "karen nguyen devops engineer | portland, or | 555-200-3000 | karen@email.com summary linkedin: linkedin.com/in/karennguyen | github: github.com/knguyen skills kubernetes  docker  terraform experience cloudops | devops engineer | 2019present reduced deployment time by 60% education psu  b.s. cs (2019)",
+      "extracted_skills": [
+        "docker",
+        "kubernetes",
+        "terraform"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 42.0,
+        "experience": 0.0,
+        "semantic": 51.5,
+        "education": 40.0,
+        "final": 31.1
+      },
+      "missing_skills": [
+        "fastapi",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [
+        "docker",
+        "kubernetes"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 012 Social Links Contact\nRole      : Senior Backend Engineer\nScore     : 31.10%\n\nStrengths:\n- Matched 2/5 required skills: docker, kubernetes\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.52\n- Matched preferred skills: terraform\n\nGaps:\n- Missing required skills: fastapi, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0822,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "5eaeb8ac-41d3-4ea1-87a8-60f4c6b6ccc5",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_013_gpa_listed.docx",
+      "name": "Resume 013 Gpa Listed",
+      "parsed_text": "leo kim entry level analyst | ann arbor, mi | 555-300-4000 | leo@email.com summary recent graduate with strong academic record. skills excel  sql  powerbi experience big bank | intern | summer 2023 analyzed loan portfolios education university of michigan  b.s. finance, gpa: 3.95/4.0 (2024)",
+      "extracted_skills": [
+        "power bi",
+        "sql"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 20.28,
+        "education": 40.0,
+        "final": 16.06
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python"
+      ],
+      "matched_skills": [
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 013 Gpa Listed\nRole      : Senior Backend Engineer\nScore     : 16.06%\n\nStrengths:\n- Matched 1/5 required skills: sql\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.20\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0285,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "86402a7a-2ff2-47f2-ba59-961ecec061c3",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_018_remote_work.docx",
+      "name": "Resume 018 Remote Work",
+      "parsed_text": "quinn torres remote software engineer | remote (us) | 555-800-9000 | quinn@email.com summary 100% remote engineer since 2017. strong async communication and self-management. skills go  grpc  kafka experience distributedco (remote) | backend engineer | 2020present async collaboration across 6 time zones education online  coursera/edx  self-taught + certifications (2017)",
+      "extracted_skills": [
+        "go",
+        "grpc",
+        "kafka"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 2.0,
+        "experience": 0.0,
+        "semantic": 41.99,
+        "education": 40.0,
+        "final": 13.2
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 018 Remote Work\nRole      : Senior Backend Engineer\nScore     : 13.20%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.42\n- Matched preferred skills: kafka\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0505,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "353f37ca-6096-4363-b7fb-28e15afdfb1e",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_019_non_english_chars.docx",
+      "name": "Resume 019 Non English Chars",
+      "parsed_text": "sren ngstrm-oo systems architect | copenhagen, denmark | +45 12 34 56 78 | soren@email.dk summary nordic systems architect specializing in distributed systems. skills erlang  elixir  kafka experience telecomdk | principal architect | 2016present designed 99.999% uptime platform education dtu  m.sc. computer science (2016)",
+      "extracted_skills": [
+        "kafka"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 2.0,
+        "experience": 0.0,
+        "semantic": 40.56,
+        "education": 40.0,
+        "final": 12.91
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 019 Non English Chars\nRole      : Senior Backend Engineer\nScore     : 12.91%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.41\n- Matched preferred skills: kafka\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0582,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "18f1fbaa-a0cb-4dc0-9e43-6167743c0960",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_020_multiple_degrees.docx",
+      "name": "Resume 020 Multiple Degrees",
+      "parsed_text": "rachel kim ai researcher | palo alto, ca | 555-900-1000 | rachel@email.com summary dual-phd in cs and neuroscience. skills tensorflow  fmri analysis  python experience deepmind | research scientist | 2022present published at neurips, icml education stanford  ph.d. computer science (2022) stanford  ph.d. neuroscience (2022) mit  b.s. electrical engineering (2017)",
+      "extracted_skills": [
+        "python",
+        "tensorflow"
+      ],
+      "experience_years": 0.0,
+      "education_level": "phd",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 29.38,
+        "education": 100.0,
+        "final": 23.88
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 020 Multiple Degrees\nRole      : Senior Backend Engineer\nScore     : 23.88%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.29\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: phd (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0734,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "5d5dc563-552d-4949-b92c-383e280a738b",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_022_freelance_history.docx",
+      "name": "Resume 022 Freelance History",
+      "parsed_text": "tara hill freelance developer | austin, tx | 555-020-2020 | tara@freelance.com summary independent contractor for 7 years. skills wordpress  php  javascript experience self-employed / various clients | freelance web developer | 2017present built 100+ websites clients include fortune 500 companies education ut austin  b.f.a. graphic design (2017)",
+      "extracted_skills": [
+        "javascript",
+        "php",
+        "wordpress"
+      ],
+      "experience_years": 7.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 100.0,
+        "semantic": 33.17,
+        "education": 40.0,
+        "final": 40.63
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 022 Freelance History\nRole      : Senior Backend Engineer\nScore     : 40.63%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 7.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.33\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0658,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "fec68704-573f-457c-80e7-c0f0dc4f8ed9",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_023_long_skills_list.docx",
+      "name": "Resume 023 Long Skills List",
+      "parsed_text": "uma johansson full stack developer | san jose, ca | 555-030-3030 | uma@email.com summary versatile developer proficient in many technologies. skills javascript  typescript  react  angular  vue  node.js  express  django  flask  fastapi  spring boot  ruby on rails  php  laravel  postgresql  mysql  mongodb  redis  elasticsearch  aws  gcp  azure  docker  kubernetes  terraform  jenkins  github actions  graphql  rest  grpc experience bigtech | senior full stack engineer | 2018present worked across entire stack education sjsu  b.s. software engineering (2018)",
+      "extracted_skills": [
+        "angular",
+        "aws",
+        "azure",
+        "django",
+        "docker",
+        "elasticsearch",
+        "express",
+        "fastapi",
+        "flask",
+        "gcp",
+        "github actions",
+        "graphql",
+        "grpc",
+        "javascript",
+        "jenkins",
+        "kubernetes",
+        "laravel",
+        "mongodb",
+        "mysql",
+        "php",
+        "postgresql",
+        "react",
+        "redis",
+        "ruby",
+        "spring",
+        "terraform",
+        "typescript",
+        "vue"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 64.0,
+        "experience": 0.0,
+        "semantic": 63.17,
+        "education": 40.0,
+        "final": 42.23
+      },
+      "missing_skills": [
+        "python",
+        "sql"
+      ],
+      "matched_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 023 Long Skills List\nRole      : Senior Backend Engineer\nScore     : 42.23%\n\nStrengths:\n- Matched 3/5 required skills: docker, fastapi, kubernetes\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.63\n- Matched preferred skills: redis, terraform\n\nGaps:\n- Missing required skills: python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1024,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "8d433fc2-6d3a-4abf-b0e1-43ed8e14fbb7",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_024_certification_heavy.docx",
+      "name": "Resume 024 Certification Heavy",
+      "parsed_text": "victor okafor cloud architect | houston, tx | 555-040-4040 | victor@email.com summary aws certified solutions architect | gcp professional cloud architect | azure solutions architect expert | cissp | cism | pmp | six sigma black belt skills aws  gcp  azure  security  project management experience cloudarch inc | principal cloud architect | 2016present architected multi-cloud strategy education rice university  m.s. computer science (2016)",
+      "extracted_skills": [
+        "aws",
+        "azure",
+        "black",
+        "gcp"
+      ],
+      "experience_years": 0.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 41.77,
+        "education": 100.0,
+        "final": 18.35
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 024 Certification Heavy\nRole      : Senior Backend Engineer\nScore     : 18.35%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.42\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0849,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "d7e77844-2a5e-41a1-9fb7-f0b4db4db8a3",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_025_academic_publications.docx",
+      "name": "Resume 025 Academic Publications",
+      "parsed_text": "wendy liu research scientist | cambridge, ma | 555-050-5050 | wendy@uni.edu summary selected publications: (1) liu et al. \"attention is all you need 2.0\" neurips 2023. (2) liu & brown \"scaling laws revisited\" icml 2022. (3) liu et al. \"foundation models for healthcare\" nature 2021. skills pytorch  jax  c++ experience mit csail | research scientist | 2019present led $2m nsf-funded project education mit  ph.d. eecs (2019)",
+      "extracted_skills": [
+        "pytorch"
+      ],
+      "experience_years": 0.0,
+      "education_level": "phd",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 30.54,
+        "education": 100.0,
+        "final": 16.11
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 025 Academic Publications\nRole      : Senior Backend Engineer\nScore     : 16.11%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.31\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: phd (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0883,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "f992b20d-ba23-4c93-93fa-e1a49f2d08c8",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_028_no_education.docx",
+      "name": "Resume 028 No Education",
+      "parsed_text": "zach miller self-taught developer | las vegas, nv | 555-080-8080 | zach@email.com summary self-taught engineer with 8 years professional experience. no formal degree. skills python  machine learning  data engineering experience techstartup | lead data engineer | 2020present built ml pipeline processing 1b events/day datafirm | data engineer | 20162020 etl and warehousing",
+      "extracted_skills": [
+        "etl",
+        "python"
+      ],
+      "experience_years": 8.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 100.0,
+        "semantic": 55.19,
+        "education": 40.0,
+        "final": 53.04
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 028 No Education\nRole      : Senior Backend Engineer\nScore     : 53.04%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 8.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.55\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1177,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "b258fab9-fdca-4935-b02b-d40dcd230981",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_029_international_address.docx",
+      "name": "Resume 029 International Address",
+      "parsed_text": "aiko tanaka business analyst | 2-1-1 marunouchi, chiyoda, tokyo 100-0005, japan | +81-3-1234-5678 | aiko@email.jp summary bilingual (japanese/english) ba with 6 years cross-border experience. skills sql  tableau  japanese  english experience sony corporation | senior business analyst | 2018present led data transformation initiative education keio university  b.a. economics (2018)",
+      "extracted_skills": [
+        "sql",
+        "tableau"
+      ],
+      "experience_years": 6.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 100.0,
+        "semantic": 14.0,
+        "education": 40.0,
+        "final": 44.8
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python"
+      ],
+      "matched_skills": [
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 029 International Address\nRole      : Senior Backend Engineer\nScore     : 44.80%\n\nStrengths:\n- Matched 1/5 required skills: sql\n- 6.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.14\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.079,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "9839e9b3-eddf-46be-8ba3-14ec35d65ad7",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_031_very_senior.docx",
+      "name": "Resume 031 Very Senior",
+      "parsed_text": "charles wellington chief technology officer | washington, dc | 555-110-1100 | charles@email.com summary cto with 30+ years of industry experience. led technology organizations of 5,000+ engineers. skills executive leadership  p&l  digital transformation experience fortune 100 corp | cto | 2010present led $500m it budget board-level technology strategy gov agency | deputy cto | 20052010 modernized legacy systems defense contractor | vp engineering | 20002005 dod classified projects ibm | senior engineer | 19952000 mainframe systems ibm | engineer | 19921995 entry level systems programming education carnegie mellon  m.s. computer science (1992) penn state  b.s. computer science (1990)",
+      "extracted_skills": [],
+      "experience_years": 30.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 0.0,
+        "experience": 100.0,
+        "semantic": 36.72,
+        "education": 100.0,
+        "final": 47.34
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 031 Very Senior\nRole      : Senior Backend Engineer\nScore     : 47.34%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 30.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.37\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1289,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "f3ff0fb0-448e-43ff-93ac-b85c04241453",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_033_no_summary.docx",
+      "name": "Resume 033 No Summary",
+      "parsed_text": "eric novak backend engineer | portland, or | 555-130-1300 | eric@email.com skills rust  go  postgresql experience infrastructure co | senior backend engineer | 2020present built high-throughput systems mentored 5 junior engineers education oregon state  b.s. cs (2020)",
+      "extracted_skills": [
+        "go",
+        "postgresql",
+        "rust"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 50.32,
+        "education": 40.0,
+        "final": 14.06
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 033 No Summary\nRole      : Senior Backend Engineer\nScore     : 14.06%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.50\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0956,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "21de7f6b-208c-4ea6-835a-ee69080c313b",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_034_awards_section.docx",
+      "name": "Resume 034 Awards Section",
+      "parsed_text": "fiona chang ux researcher | seattle, wa | 555-140-1400 | fiona@email.com summary award-winning ux researcher. awards: webby award 2023, nielsen norman ux certificate, uxpa award 2022, fastcompany innovation by design 2021. skills user research  usability testing  figma experience amazon | senior ux researcher | 2019present drove 30% conversion lift education uw  m.s. human-computer interaction (2019)",
+      "extracted_skills": [
+        "figma"
+      ],
+      "experience_years": 0.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 38.63,
+        "education": 100.0,
+        "final": 17.73
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 034 Awards Section\nRole      : Senior Backend Engineer\nScore     : 17.73%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.39\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1038,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "a7731d94-7163-43f9-8227-6c612bf9705c",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_038_blank_employer_name.docx",
+      "name": "Resume 038 Blank Employer Name",
+      "parsed_text": "julia price analyst | charlotte, nc | 555-180-1800 | julia@email.com summary analyst seeking new opportunities. skills excel  sql  tableau experience confidential employer | senior analyst | 2021present managed confidential accounts [company name withheld] | analyst | 20192021 financial analysis education unc  b.s. business (2019)",
+      "extracted_skills": [
+        "sql",
+        "tableau"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 16.22,
+        "education": 40.0,
+        "final": 15.24
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python"
+      ],
+      "matched_skills": [
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 038 Blank Employer Name\nRole      : Senior Backend Engineer\nScore     : 15.24%\n\nStrengths:\n- Matched 1/5 required skills: sql\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.16\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0984,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "d2cfdacd-08ee-481f-abfe-0bbcaf9189f8",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_040_personal_website.docx",
+      "name": "Resume 040 Personal Website",
+      "parsed_text": "laura webb front-end engineer | austin, tx | 555-200-2000 | laura@laurawebb.dev summary portfolio: laurawebb.dev | github: github.com/lwebb | dribbble: dribbble.com/lwebb | codepen: codepen.io/lwebb skills react  typescript  css animations  three.js experience designtech | senior front-end engineer | 2021present built award-winning ui components education ut austin  b.s. cs (2021)",
+      "extracted_skills": [
+        "javascript",
+        "react",
+        "typescript"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 39.62,
+        "education": 40.0,
+        "final": 11.92
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 040 Personal Website\nRole      : Senior Backend Engineer\nScore     : 11.92%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.40\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1326,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "e6e8dcc3-5b1d-49a6-a73d-22d6e836ce04",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_041_numbers_only_skills.docx",
+      "name": "Resume 041 Numbers Only Skills",
+      "parsed_text": "mark zhou hardware engineer | cupertino, ca | 555-210-2100 | mark@email.com summary hardware engineer with deep rf expertise. skills 802.11ax  5g nr  28nm cmos  ieee 802.3  3gpp release 17 experience apple | senior hardware engineer | 2017present designed wi-fi 6e chips for iphone education uiuc  m.s. electrical engineering (2017)",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 27.9,
+        "education": 100.0,
+        "final": 15.58
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 041 Numbers Only Skills\nRole      : Senior Backend Engineer\nScore     : 15.58%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.28\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1036,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "c8975ed6-a034-43bd-8044-026feb4d2013",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_042_pronouns_listed.docx",
+      "name": "Resume 042 Pronouns Listed",
+      "parsed_text": "morgan casey ux designer (they/them) | san francisco, ca | 555-220-2200 | morgan@email.com summary non-binary ux designer passionate about inclusive design. skills figma  accessibility  user research experience inclusivetech | senior ux designer | 2020present led wcag 2.2 compliance initiative education risd  m.f.a. graphic design (2020)",
+      "extracted_skills": [
+        "accessibility",
+        "figma",
+        "wcag"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 34.58,
+        "education": 40.0,
+        "final": 10.92
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 042 Pronouns Listed\nRole      : Senior Backend Engineer\nScore     : 10.92%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.35\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1233,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "05c6960b-c131-4700-b188-3ab8c7e1e9e8",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_044_internships_only.docx",
+      "name": "Resume 044 Internships Only",
+      "parsed_text": "oliver reed cs student | champaign, il | 555-240-2400 | oliver@student.edu summary junior at uiuc seeking summer 2025 internship. skills python  java  data structures experience google (internship) | software engineering intern | summer 2024 built internal tooling with python meta (internship) | software engineering intern | summer 2023 worked on news feed ranking education university of illinois  b.s. computer science (in progress) (2026 (expected))",
+      "extracted_skills": [
+        "java",
+        "python"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 48.19,
+        "education": 40.0,
+        "final": 21.64
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 044 Internships Only\nRole      : Senior Backend Engineer\nScore     : 21.64%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.48\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1132,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "42381efe-c550-4d62-8784-0573c8fc8175",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_046_creative_formatting_title.docx",
+      "name": "Resume 046 Creative Formatting Title",
+      "parsed_text": "quentin blake  creative director | brand strategist | visual storyteller | brooklyn, ny | 555-260-2600 | quentin@email.com summary award-winning creative with global brand experience across 15 countries. skills brand identity  campaign strategy  adobe creative suite experience global agency | creative director | 2018present rebranded 3 fortune 500 companies education parsons  b.f.a. communication design (2012)",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 18.33,
+        "education": 40.0,
+        "final": 7.67
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 046 Creative Formatting Title\nRole      : Senior Backend Engineer\nScore     : 7.67%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.18\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1119,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "24022358-917c-4d95-9363-1c6d5f609b79",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_049_two_page_long.docx",
+      "name": "Resume 049 Two Page Long",
+      "parsed_text": "tina brooks senior software architect | columbus, oh | 555-290-2900 | tina@email.com summary distinguished software architect with 20 years designing enterprise systems across finance, healthcare, and e-commerce sectors. skills java  spring  microservices  event sourcing  cqrs  ddd  kafka  aws  architecture experience enterprise bank | chief architect | 2018present designed core banking platform serving 5m customers led 40-person architecture guild cut infrastructure costs by $3m/year drove migration from mainframe to cloud healthsystem | principal architect | 20142018 architected ehr integration platform hipaa-compliant data lake hl7 fhir implementation retailco | senior software engineer | 20102014 built order management system scaled to handle black friday 10x load startupco | lead engineer | 20072010 greenfield platform development agile transformation consultingfirm | software engineer | 20042007 client-facing projects across industries education ohio state  m.s. computer science (2004) ohio state  b.s. mathematics (2002)",
+      "extracted_skills": [
+        "agile",
+        "aws",
+        "black",
+        "java",
+        "kafka",
+        "microservices",
+        "spring"
+      ],
+      "experience_years": 20.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 2.0,
+        "experience": 100.0,
+        "semantic": 51.25,
+        "education": 100.0,
+        "final": 51.05
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 049 Two Page Long\nRole      : Senior Backend Engineer\nScore     : 51.05%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 20.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.51\n- Matched preferred skills: kafka\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1553,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "0ce2c826-cab7-4a0a-abf8-18d7418f5397",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_052_portfolio_link_heavy.docx",
+      "name": "Resume 052 Portfolio Link Heavy",
+      "parsed_text": "wendy park graphic designer | nyc, ny | 555-320-3200 | wendy@portfolio.com summary see portfolio at: wendypark.design | behance: behance.net/wendypark | instagram: @wendyparkdesign | dribbble: dribbble.com/wendypark | 500px: 500px.com/wendypark skills illustrator  photoshop  indesign  figma experience creativeagency | senior designer | 2019present led visual identity for 20+ brands education sva  b.f.a. graphic design (2019)",
+      "extracted_skills": [
+        "figma"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 16.57,
+        "education": 40.0,
+        "final": 7.31
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 052 Portfolio Link Heavy\nRole      : Senior Backend Engineer\nScore     : 7.31%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.17\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1238,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "d2debfb2-552a-4e9b-867b-78d0ee6564f4",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_054_adjunct_academia.docx",
+      "name": "Resume 054 Adjunct Academia",
+      "parsed_text": "yvette ross adjunct professor | durham, nc | 555-340-3400 | yvette@university.edu summary teaching at 3 institutions simultaneously as adjunct faculty. skills teaching  curriculum design  research experience duke university | adjunct professor, statistics | 2022present stat 101, stat 202 nc state | adjunct lecturer, data science | 2021present ds 400 graduate seminar unc | adjunct instructor, math | 2020present math 150 calculus education duke  ph.d. statistics (2020)",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "phd",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 20.56,
+        "education": 100.0,
+        "final": 14.11
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 054 Adjunct Academia\nRole      : Senior Backend Engineer\nScore     : 14.11%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.21\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: phd (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1289,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "d0083c67-ee15-49aa-acf9-9f18001a6984",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_055_current_date_listed.docx",
+      "name": "Resume 055 Current Date Listed",
+      "parsed_text": "zoe mitchell recruiter | chicago, il | 555-350-3500 | zoe@email.com summary resume last updated: april 2026. open to opportunities as of q2 2026. skills talent acquisition  linkedin recruiting  ats experience talentco | senior recruiter | 2020present hired 200+ engineers education depaul  b.s. psychology (2020)",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 26.78,
+        "education": 40.0,
+        "final": 9.36
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 055 Current Date Listed\nRole      : Senior Backend Engineer\nScore     : 9.36%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.27\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1206,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "10232ac6-cf6e-4920-8b29-4a47c7e968f3",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_056_two_column_layout.docx",
+      "name": "Resume 056 Two Column Layout",
+      "parsed_text": "aaron long data scientist | seattle, wa | 555-360-3600 | aaron@email.com summary data scientist specializing in nlp and recommendation systems. skills python  spark  nlp  tensorflow  scala experience netflix | senior data scientist | 2020present built recommendation model serving 200m users education ucla  ph.d. statistics (2020)",
+      "extracted_skills": [
+        "python",
+        "scala",
+        "spark",
+        "tensorflow"
+      ],
+      "experience_years": 0.0,
+      "education_level": "phd",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 40.61,
+        "education": 100.0,
+        "final": 26.12
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 056 Two Column Layout\nRole      : Senior Backend Engineer\nScore     : 26.12%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.41\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: phd (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1259,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "bd9e835e-aa7a-4402-9e17-4214e826d2c5",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_058_coding_in_summary.docx",
+      "name": "Resume 058 Coding In Summary",
+      "parsed_text": "chad stevens platform engineer | austin, tx | 555-380-3800 | chad@email.com summary tech stack: python >= 3.11 | node.js >= 20 | postgresql >= 15 | redis >= 7 | docker >= 24 | kubectl >= 1.28 skills python  node.js  postgresql experience platformco | platform engineer | 2021present built internal paas on kubernetes education ut  b.s. cs (2021)",
+      "extracted_skills": [
+        "docker",
+        "javascript",
+        "kubernetes",
+        "postgresql",
+        "python",
+        "redis"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 62.0,
+        "experience": 0.0,
+        "semantic": 67.21,
+        "education": 40.0,
+        "final": 42.24
+      },
+      "missing_skills": [
+        "fastapi",
+        "sql"
+      ],
+      "matched_skills": [
+        "docker",
+        "kubernetes",
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 058 Coding In Summary\nRole      : Senior Backend Engineer\nScore     : 42.24%\n\nStrengths:\n- Matched 3/5 required skills: docker, kubernetes, python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.67\n- Matched preferred skills: redis\n\nGaps:\n- Missing required skills: fastapi, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1061,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "8ea56c6c-6254-4d4a-bd5a-16a9d4b95915",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_059_reentry_after_incarceration.docx",
+      "name": "Resume 059 Reentry After Incarceration",
+      "parsed_text": "david brooks warehouse associate | detroit, mi | 555-390-3900 | david@email.com summary motivated professional with strong work ethic. completed vocational training (20202022). eager to contribute and grow. skills forklift certified  inventory management  team collaboration experience fresh start logistics | warehouse associate | 2022present maintained 99% inventory accuracy education detroit vocational institute  certificate in logistics management (2022) southeastern high school  ged (2010)",
+      "extracted_skills": [],
+      "experience_years": 0.0,
+      "education_level": "associate",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 26.93,
+        "education": 70.0,
+        "final": 12.39
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 059 Reentry After Incarceration\nRole      : Senior Backend Engineer\nScore     : 12.39%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.27\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: associate (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1274,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "f209e4f9-ab06-4f9f-ae5f-f6ca01b049f6",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_061_hedge_fund_finance.docx",
+      "name": "Resume 061 Hedge Fund Finance",
+      "parsed_text": "felix thornton portfolio manager | greenwich, ct | 555-410-4100 | felix@hedgefund.com summary equity l/s portfolio manager, aum $2.3b. annualized alpha +8.2% over 5 years (sharpe 1.8). skills equity research  risk management  bloomberg  python/factset experience tiger cub fund | portfolio manager | 2018present managed $2.3b l/s equity book hired and managed team of 4 analysts education columbia business school  mba (2015)",
+      "extracted_skills": [
+        "python"
+      ],
+      "experience_years": 5.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 20.0,
+        "experience": 100.0,
+        "semantic": 16.95,
+        "education": 100.0,
+        "final": 51.39
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 061 Hedge Fund Finance\nRole      : Senior Backend Engineer\nScore     : 51.39%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 5.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.17\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1144,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "cc158737-d78a-426e-9406-5e6be0ee3890",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_063_contractor_1099.docx",
+      "name": "Resume 063 Contractor 1099",
+      "parsed_text": "harry webb independent contractor (1099) | remote | 555-430-4300 | harry@contract.com summary all engagements are contract/1099. available for w-2 full-time starting q3 2024. skills react  typescript  graphql experience client: fintech startup (via toptal) | contract frontend engineer | jan 2024present building trading dashboard client: e-commerce co (direct) | contract frontend engineer | jun 2023dec 2023 redesigned checkout flow education purdue  b.s. cs (2018)",
+      "extracted_skills": [
+        "graphql",
+        "react",
+        "typescript"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 29.14,
+        "education": 40.0,
+        "final": 9.83
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 063 Contractor 1099\nRole      : Senior Backend Engineer\nScore     : 9.83%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.29\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.105,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "cc7adcf3-acec-4d55-8f1a-731b8d412a80",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_065_industry_change_unrelated.docx",
+      "name": "Resume 065 Industry Change Unrelated",
+      "parsed_text": "james cook software engineer | nashville, tn | 555-450-4500 | james@email.com summary unique career: 8 years as professional chef  2-year coding bootcamp  software engineer. skills python  react  sql experience techstartup | software engineer | 2022present full-stack feature development top nashville restaurant | executive chef | 20142020 managed kitchen of 20 michelin bib gourmand 2018 education nashville software school  full stack development bootcamp (2022) culinary institute of america  a.o.s. culinary arts (2014)",
+      "extracted_skills": [
+        "chef",
+        "python",
+        "react",
+        "sql"
+      ],
+      "experience_years": 8.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 40.0,
+        "experience": 100.0,
+        "semantic": 42.03,
+        "education": 40.0,
+        "final": 58.41
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes"
+      ],
+      "matched_skills": [
+        "python",
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 065 Industry Change Unrelated\nRole      : Senior Backend Engineer\nScore     : 58.41%\n\nStrengths:\n- Matched 2/5 required skills: python, sql\n- 8.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.42\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1138,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "e2240bf9-37bd-4986-b1f2-191547489625",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_068_very_short_tenures.docx",
+      "name": "Resume 068 Very Short Tenures",
+      "parsed_text": "maya singh engineer | sf, ca | 555-480-4800 | maya@email.com summary seeking stable long-term opportunity. previous short tenures due to startup closures. skills python  go  kubernetes experience startup (closed) | engineer | oct 2023dec 2023 company closed after series a failed another startup (acquired) | engineer | may 2023sep 2023 company acquired, team dissolved stable corp | engineer | 20212023 solid 2-year run education berkeley  b.s. eecs (2021)",
+      "extracted_skills": [
+        "go",
+        "kubernetes",
+        "python"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 40.0,
+        "experience": 0.0,
+        "semantic": 48.96,
+        "education": 40.0,
+        "final": 29.79
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "sql"
+      ],
+      "matched_skills": [
+        "kubernetes",
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 068 Very Short Tenures\nRole      : Senior Backend Engineer\nScore     : 29.79%\n\nStrengths:\n- Matched 2/5 required skills: kubernetes, python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.49\n\nGaps:\n- Missing required skills: docker, fastapi, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.1036,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "3808c19b-b547-42a8-ae2a-b3a7f6b41c3a",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_072_html_entities_in_text.docx",
+      "name": "Resume 072 Html Entities In Text",
+      "parsed_text": "quinn <hacker> li security engineer | san francisco & new york | 555-520-5200 | quinn@email.com summary skills: sql injection prevention, xss mitigation (e.g. filtering <script> tags), & csrf protection. skills penetration testing  owasp top 10  bug bounty experience secureco | security engineer | 2020present found & reported 15 cves xss/sqli/csrf mitigation at scale education cmu  m.s. information security (2020)",
+      "extracted_skills": [
+        "owasp",
+        "sql"
+      ],
+      "experience_years": 0.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 29.46,
+        "education": 100.0,
+        "final": 23.89
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python"
+      ],
+      "matched_skills": [
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 072 Html Entities In Text\nRole      : Senior Backend Engineer\nScore     : 23.89%\n\nStrengths:\n- Matched 1/5 required skills: sql\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.29\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0827,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "2dcb6980-ceca-484f-862c-d40a7392028f",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_073_high_salary_numbers.docx",
+      "name": "Resume 073 High Salary Numbers",
+      "parsed_text": "richard tan managing director | new york, ny | 555-530-5300 | richard@email.com summary md at bulge bracket bank. total comp fy2023: $4.2m (base $500k + bonus $3.7m). 15 years at same firm. skills m&a  capital markets  client coverage experience goldman sachs | managing director | 2018present coverage of tmt sector led $8b acquisition in 2023 education harvard  b.a. economics (2008)",
+      "extracted_skills": [],
+      "experience_years": 15.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 100.0,
+        "semantic": 15.84,
+        "education": 40.0,
+        "final": 37.17
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 073 High Salary Numbers\nRole      : Senior Backend Engineer\nScore     : 37.17%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 15.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.16\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0914,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "903bd4d0-87b1-465c-a90c-5716887b1793",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_075_part_time_history.docx",
+      "name": "Resume 075 Part Time History",
+      "parsed_text": "thomas wu software developer | sacramento, ca | 555-550-5500 | thomas@email.com summary combination of part-time and full-time roles while completing degree. skills javascript  python  sql experience techco | software developer (full-time) | 2022present full-stack development freelance | web developer (part-time, 15hrs/week) | 20202022 client websites campus it | it help desk (part-time, 10hrs/week) | 20192022 student support education sacramento state  b.s. cs (2022)",
+      "extracted_skills": [
+        "javascript",
+        "python",
+        "sql"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 40.0,
+        "experience": 0.0,
+        "semantic": 42.56,
+        "education": 40.0,
+        "final": 28.51
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes"
+      ],
+      "matched_skills": [
+        "python",
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 075 Part Time History\nRole      : Senior Backend Engineer\nScore     : 28.51%\n\nStrengths:\n- Matched 2/5 required skills: python, sql\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.43\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.094,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "3c33d912-ca7b-4d9e-8de2-a8e06e833275",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_077_future_graduation_date.docx",
+      "name": "Resume 077 Future Graduation Date",
+      "parsed_text": "violet chang student | tempe, az | 555-570-5700 | violet@student.edu summary junior at asu. expected graduation: december 2025. available for internship summer 2025. skills c  python  algorithms experience asu research lab | research assistant | 2024present robotics research education arizona state university  b.s. computer science (expected dec 2025) (2025)",
+      "extracted_skills": [
+        "azure",
+        "python"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 36.39,
+        "education": 40.0,
+        "final": 19.28
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 077 Future Graduation Date\nRole      : Senior Backend Engineer\nScore     : 19.28%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.36\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0866,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "f6553bda-56f0-4f1c-aa52-1f1e0fd6582b",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_079_extensive_tech_stack.docx",
+      "name": "Resume 079 Extensive Tech Stack",
+      "parsed_text": "xena park platform engineer | seattle, wa | 555-590-5900 | xena@email.com summary full infrastructure stack: linux (ubuntu 22.04, rhel 9) | networking (bgp, ospf, vxlan) | kubernetes (eks, gke, aks) | service mesh (istio, linkerd) | observability (prometheus, grafana, jaeger, loki) | iac (terraform, pulumi, cdk) | ci/cd (argocd, flux, github actions, tekton) skills kubernetes  terraform  linux  networking experience aws | senior platform engineer | 2019present built internal paas for 10k engineers education uw  b.s. cs (2019)",
+      "extracted_skills": [
+        "argocd",
+        "aws",
+        "ci/cd",
+        "github actions",
+        "grafana",
+        "istio",
+        "jaeger",
+        "kubernetes",
+        "linkerd",
+        "linux",
+        "loki",
+        "microservices",
+        "prometheus",
+        "pulumi",
+        "terraform"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 24.0,
+        "experience": 0.0,
+        "semantic": 48.41,
+        "education": 40.0,
+        "final": 23.28
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [
+        "kubernetes"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 079 Extensive Tech Stack\nRole      : Senior Backend Engineer\nScore     : 23.28%\n\nStrengths:\n- Matched 1/5 required skills: kubernetes\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.48\n- Matched preferred skills: linux, terraform\n\nGaps:\n- Missing required skills: docker, fastapi, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0831,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "55d03e6e-847c-452e-a190-776147d6a550",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_082_ten_plus_bullets_per_job.docx",
+      "name": "Resume 082 Ten Plus Bullets Per Job",
+      "parsed_text": "brian walsh vp engineering | philadelphia, pa | 555-620-6200 | brian@email.com summary engineering executive. skills engineering management  strategy  scaling experience scaleco | vp engineering | 2019present grew engineering org from 10 to 120 engineers established sdlc and code review processes reduced p1 incidents by 80% through sre practices implemented quarterly okr process led $20m series b technical due diligence hired 5 engineering managers, 3 staff engineers launched 3 major products generating $15m arr migrated monolith to microservices (18-month project) implemented zero-trust security architecture reduced aws costs by $2m/year through optimization built internship program, converted 8 interns to full-time education penn  b.s. cs (2012)",
+      "extracted_skills": [
+        "aws",
+        "microservices",
+        "sre"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 44.32,
+        "education": 40.0,
+        "final": 12.86
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 082 Ten Plus Bullets Per Job\nRole      : Senior Backend Engineer\nScore     : 12.86%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.44\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0942,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "4cefb44c-3f44-4667-981a-e007e8a5793e",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_091_one_word_skills.docx",
+      "name": "Resume 091 One Word Skills",
+      "parsed_text": "kim bell developer | richmond, va | 555-710-7100 | kim@email.com summary developer. skills code  git  test  build  deploy  debug  review  design  lead  ship experience co | dev | 2020now built stuff education vcu  b.s. (2020)",
+      "extracted_skills": [
+        "git"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 34.8,
+        "education": 40.0,
+        "final": 10.96
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 091 One Word Skills\nRole      : Senior Backend Engineer\nScore     : 10.96%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.35\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0815,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "c6b6ecb4-d79a-462a-a620-b6e93aaa520a",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_092_celebrity_name.docx",
+      "name": "Resume 092 Celebrity Name",
+      "parsed_text": "john smith software engineer | anywhere, usa | 555-720-7200 | john.smith@email.com summary common name edge case. not the actor, not the founding father. skills python  java  sql experience genericcorp | software engineer | 2020present built generic software education state university  b.s. cs (2020)",
+      "extracted_skills": [
+        "java",
+        "python",
+        "sql"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 40.0,
+        "experience": 0.0,
+        "semantic": 42.2,
+        "education": 40.0,
+        "final": 28.44
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes"
+      ],
+      "matched_skills": [
+        "python",
+        "sql"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 092 Celebrity Name\nRole      : Senior Backend Engineer\nScore     : 28.44%\n\nStrengths:\n- Matched 2/5 required skills: python, sql\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.42\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0811,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "f8cb2410-ab07-4776-8463-40224538fed1",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_093_no_contact_info.docx",
+      "name": "Resume 093 No Contact Info",
+      "parsed_text": "anonymous applicant senior engineer summary contact information omitted intentionally for privacy. please contact recruiter for details. skills distributed systems  python  c++ experience major tech company (confidential) | senior software engineer | 2018present ic5-level impact education top university (withheld)  m.s. cs (2018)",
+      "extracted_skills": [
+        "python"
+      ],
+      "experience_years": 0.0,
+      "education_level": "master",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 37.34,
+        "education": 100.0,
+        "final": 25.47
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 093 No Contact Info\nRole      : Senior Backend Engineer\nScore     : 25.47%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.37\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: master (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0772,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "18695f02-bbb5-476e-9390-5ac3843d5610",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_094_all_lowercase.docx",
+      "name": "Resume 094 All Lowercase",
+      "parsed_text": "nina ross graphic designer | brooklyn, ny | 555-730-7300 | nina@email.com summary creative designer specializing in brand identity and motion graphics. skills after effects  illustrator  figma  cinema 4d experience cool agency | senior designer | 2020present rebranded 10 startups designed for apple, google, nike education pratt institute  b.f.a. graphic design (2020)",
+      "extracted_skills": [
+        "figma"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 13.21,
+        "education": 40.0,
+        "final": 6.64
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 094 All Lowercase\nRole      : Senior Backend Engineer\nScore     : 6.64%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.13\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0753,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "b555e187-9ce8-4f65-824c-4a26f9469e5d",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_095_dot_separated_skills.docx",
+      "name": "Resume 095 Dot Separated Skills",
+      "parsed_text": "oscar lee backend engineer | seattle, wa | 555-740-7400 | oscar@email.com summary python  fastapi  postgresql  redis  celery  docker  aws  github  pytest  alembic  sqlalchemy  pydantic  asyncio skills python  fastapi  postgresql  redis  aws experience apifirst | backend engineer | 2021present built high-performance rest apis serving 50m req/day education uw  b.s. cs (2021)",
+      "extracted_skills": [
+        "alembic",
+        "aws",
+        "celery",
+        "docker",
+        "fastapi",
+        "postgresql",
+        "python",
+        "redis",
+        "sqlalchemy"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 62.0,
+        "experience": 0.0,
+        "semantic": 70.34,
+        "education": 40.0,
+        "final": 42.87
+      },
+      "missing_skills": [
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "docker",
+        "fastapi",
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 095 Dot Separated Skills\nRole      : Senior Backend Engineer\nScore     : 42.87%\n\nStrengths:\n- Matched 3/5 required skills: docker, fastapi, python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.70\n- Matched preferred skills: redis\n\nGaps:\n- Missing required skills: kubernetes, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0698,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "1acde38f-a275-4584-aa6c-bc2f6c6326a3",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_097_interests_listed.docx",
+      "name": "Resume 097 Interests Listed",
+      "parsed_text": "quincy adams software engineer | boise, id | 555-760-7600 | quincy@email.com summary hobbies & interests: rock climbing (bouldering v6), homebrewing beer, amateur radio (call sign: kd9xyz), competitive chess (uscf 1850), beekeeping (3 hives), trail running (ultramarathons). skills python  c++  embedded systems experience techboise | software engineer | 2020present iot firmware development education boise state  b.s. cs (2020)",
+      "extracted_skills": [
+        "embedded systems",
+        "firmware",
+        "iot",
+        "python"
+      ],
+      "experience_years": 0.0,
+      "education_level": "none",
+      "scores": {
+        "skills": 20.0,
+        "experience": 0.0,
+        "semantic": 41.85,
+        "education": 40.0,
+        "final": 20.37
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "sql"
+      ],
+      "matched_skills": [
+        "python"
+      ],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 097 Interests Listed\nRole      : Senior Backend Engineer\nScore     : 20.37%\n\nStrengths:\n- Matched 1/5 required skills: python\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.42\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, sql\n- Education: none (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0663,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    },
+    {
+      "candidate_id": "292929d7-dbe7-47fa-a296-d84a42cbcc4a",
+      "file_path": "C:\\Users\\JAYAN\\AppData\\Local\\Temp\\ats_bulk_api_pdhx6elt\\resume_100_extreme_edge_all_combined.docx",
+      "name": "Resume 100 Extreme Edge All Combined",
+      "parsed_text": "ve-mller o'rilly-nakamura  jr., ph.d.  chief ai officer | board director | author | speaker | forbes 30u30 | patent holder | global / remote (u.s. citizen | eu citizen | work auth: us, uk, eu, au) | +1 (555) 790-7900 ext. 42 | whatsapp: same | eve+resume@eve-muller.io summary the ultimate edge case resume. languages: en fr de jp zh ar (6 languages). active clearances: ts/sci + nato. 28 patents (us, eu, jp). books: \"ai ethics\" (2022) & \"future of work\" (2021). compensation target: $2m+ tcc (salary + equity + board fees). currently at: [confidential]. skills ai/ml  quantum computing  blockchain  biotech  space tech      experience [confidential  fortune 10] | chief ai officer | 2023present details nda-protected startup (pre-ipo, unicorn $4.2b val.) | co-founder & cto | 20202023 led ipo prep (filed s-1 2023) team: 0400 engineers globally deepmind / google brain / openai (consulting) | research advisor | 20182020 concurrent consulting at 3 organizations education mit  ph.d. cs + ph.d. cognitive science (joint) (2018) oxford (rhodes scholar)  m.phil. computer science (2014) harvard + mit (dual degree)  b.s. mathematics & b.s. physics (2013)",
+      "extracted_skills": [
+        "blockchain",
+        "openai api",
+        "typescript"
+      ],
+      "experience_years": 0.0,
+      "education_level": "phd",
+      "scores": {
+        "skills": 0.0,
+        "experience": 0.0,
+        "semantic": 35.3,
+        "education": 100.0,
+        "final": 17.06
+      },
+      "missing_skills": [
+        "docker",
+        "fastapi",
+        "kubernetes",
+        "python",
+        "sql"
+      ],
+      "matched_skills": [],
+      "explanation": "Candidate Evaluation\nCandidate : Resume 100 Extreme Edge All Combined\nRole      : Senior Backend Engineer\nScore     : 17.06%\n\nStrengths:\n- Matched 0/5 required skills: none\n- 0.0 years experience (required: 3+)\n- Semantic alignment with JD: 0.35\n\nGaps:\n- Missing required skills: docker, fastapi, kubernetes, python, sql\n- Education: phd (required: bachelor)\n\nRecommendation: Below threshold. Unlikely fit for current role.",
+      "status": "processed",
+      "stage_timings": {
+        "parse": 0.0658,
+        "extract": 0.0,
+        "embed": 0.0001,
+        "match": 0.0,
+        "score": 0.0
+      },
+      "error_message": null
+    }
+  ],
+  "summary_stats": {
+    "avg_score": 25.45,
+    "score_distribution": {
+      "80-100": 0,
+      "60-80": 0,
+      "40-60": 12,
+      "0-40": 37
+    },
+    "most_common_missing_skill": "fastapi",
+    "most_common_missing_skill_count": 47,
+    "cache_hits": 49,
+    "cache_hit_rate": 1.0
+  }
+}
